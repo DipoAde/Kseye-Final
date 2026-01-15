@@ -1,0 +1,11 @@
+book_id,book_title,borrower_id,borrower_name,due_date,returned
+B001,The Pragmatic Programmer,U1001,Alice Johnson,2025-12-01,false
+B002,Clean Code,U1002,Bob Smith,2025-10-15,false
+B003,Design Patterns,U1001,Alice Johnson,2026-02-01,false
+B004,Introduction to Algorithms,U1003,Charlie Brown,2025-09-10,true
+B005,Python Crash Course,U1004,Diana Evans,2025-10-01,false
+B006,Effective Python,U1002,Bob Smith,2026-01-20,true
+B007,Refactoring,U1005,Edward King,2025-08-30,false
+B008,You Don’t Know JS,U1006,Fiona Green,2026-03-15,false
+B009,Domain-Driven Design,U1003,Charlie Brown,2025-09-05,false
+B010,Fluent Python,U1004,Diana Evans,2025-11-20,true
